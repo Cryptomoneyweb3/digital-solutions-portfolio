@@ -1,1 +1,274 @@
 
+/* SAVANNA BITES - RESTAURANT WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #FFFDF7;
+    color: #29251F;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.header {
+    background: #251B14;
+    color: white;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #F5B544;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navigation a:hover {
+    color: #F5B544;
+}
+
+.hero {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(20, 15, 10, 0.65),
+        rgba(20, 15, 10, 0.65)),
+        url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.tagline {
+    color: #C47B18;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero .tagline {
+    color: #F5B544;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #C47B18;
+    color: white;
+    text-decoration: none;
+    padding: 14px 27px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #965A0E;
+    transform: translateY(-2px);
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #251B14;
+}
+
+.intro {
+    margin-bottom: 25px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu-info {
+    padding: 22px;
+}
+
+.menu-info h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.menu-info p {
+    color: #665D52;
+    margin-bottom: 12px;
+}
+
+.menu-info strong {
+    color: #B56A0C;
+    font-size: 19px;
+}
+
+.notice {
+    font-size: 12px;
+    color: #756B60;
+    margin-top: 25px;
+}
+
+.about {
+    background: #F5EBDD;
+}
+
+.about p:not(.tagline) {
+    max-width: 800px;
+    margin-bottom: 15px;
+}
+
+.contact {
+    background: #251B14;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact .tagline {
+    color: #F5B544;
+}
+
+.contact p:not(.tagline) {
+    margin-bottom: 20px;
+}
+
+.contact .notice {
+    color: #D6C8B8;
+}
+
+.footer {
+    background: #120E0A;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+a:focus-visible {
+    outline: 3px solid #F5B544;
+    outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+
+    .nav-container {
+        justify-content: center;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
