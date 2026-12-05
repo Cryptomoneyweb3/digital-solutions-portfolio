@@ -684,6 +684,48 @@ button {
   margin-top: 25px;
 }
 
+/* FEATURED RESTAURANT WEBSITE DEMONSTRATION */
+
+.preview-restaurant {
+  background: linear-gradient(135deg, #10243d, #14543c);
+  color: #ffffff;
+  text-align: center;
+  gap: 10px;
+}
+
+.preview-restaurant .restaurant-icon {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.preview-restaurant strong {
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.preview-restaurant small {
+  color: #dcefe5;
+  font-size: 11px;
+}
+
+.portfolio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 12px;
+}
+
+.portfolio-actions .service-link {
+  margin-top: 0;
+}
+
+.portfolio-disclaimer {
+  margin: 12px 0 0 !important;
+  font-size: 11px !important;
+  color: #65738a;
+}
+
 /* PROCESS */
 
 .process-grid {
