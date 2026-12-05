@@ -1,1 +1,298 @@
 
+/* DIGITAL SOLUTIONS - PROFESSIONAL WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F1F5F9;
+    color: #0F172A;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.site-header {
+    background: #0F172A;
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.logo-mark {
+    background: #2563EB;
+    padding: 7px 10px;
+    border-radius: 8px;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.main-nav a:hover {
+    color: #60A5FA;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0F172A, #1E40AF);
+    color: white;
+    padding: 110px 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.eyebrow {
+    color: #2563EB;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero .eyebrow {
+    color: #93C5FD;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 54px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #E2E8F0;
+    font-size: 17px;
+}
+
+.primary-button,
+.whatsapp-button {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: #2563EB;
+    color: white;
+}
+
+.primary-button:hover {
+    background: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #0F172A;
+}
+
+.section p {
+    max-width: 850px;
+}
+
+.mission-section,
+.process-section {
+    background: white;
+}
+
+.services-section,
+.projects-section {
+    background: #E2E8F0;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.service-card,
+.info-card,
+.project-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
+}
+
+.service-card h3,
+.info-card h3,
+.project-card h3 {
+    color: #1D4ED8;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.service-card p,
+.info-card p,
+.project-card p {
+    color: #475569;
+}
+
+.project-label {
+    display: inline-block;
+    margin-top: 18px;
+    background: #DBEAFE;
+    color: #1E40AF;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.contact-section {
+    background: #0F172A;
+    color: white;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: white;
+}
+
+.contact-section p {
+    margin: 0 auto 25px;
+    color: #CBD5E1;
+}
+
+.contact-section .eyebrow {
+    color: #93C5FD;
+}
+
+.whatsapp-button {
+    background: #16A34A;
+    color: white;
+}
+
+.whatsapp-button:hover {
+    background: #15803D;
+    transform: translateY(-2px);
+}
+
+.site-footer {
+    background: #020617;
+    color: #CBD5E1;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+.site-footer p + p {
+    margin-top: 8px;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: white;
+    color: #0F172A;
+    padding: 10px;
+    z-index: 2000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+a:focus-visible {
+    outline: 3px solid #60A5FA;
+    outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+    .header-content {
+        justify-content: center;
+    }
+
+    .main-nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
